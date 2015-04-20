@@ -1,5 +1,6 @@
-![](https://github.com/rodneykinney/quisp/blob/master/examples/WorldPopulation.png)
+<img src="https://github.com/rodneykinney/quisp/blob/master/examples/WorldPopulation.png" width="400" height="400">
 
+    import quisp.Plot._
     area(List(502, 635, 809, 947, 1402, 3634, 5268))
       .yAxis.title.text("Millions")
       .title.text("Worldwide population by Region")
