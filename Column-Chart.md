@@ -1,4 +1,4 @@
-<img src="https://github.com/rodneykinney/quisp/blob/master/examples/LargestCities.png" height=300 width=300>
+<img src="https://github.com/rodneykinney/quisp/blob/master/examples/LargestCities.png" height=400 width=400>
 
     import quisp.Plot._
     import java.awt.Color
