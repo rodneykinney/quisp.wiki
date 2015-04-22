@@ -30,7 +30,7 @@
       .title.text("World's largest cities")
       .legend.enabled(false)
       .xAxis.axisType(AxisType.category)
-      .xAxis.addOption("labels", Map("rotation" -> -45))
+      .xAxis.additionalField("labels", Map("rotation" -> -45))
       .yAxis.title.text("Population")
       .series(0).showPointLabels(
         PointLabelFormat(
