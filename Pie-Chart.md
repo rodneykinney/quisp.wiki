@@ -15,6 +15,6 @@
     pie(data)
       .title.text("Browser market share")
       .series(0).showPointLabels(
-        PointLabelFormat(other =
+        PointLabelFormat(additionalFields =
           Map("format" -> "{point.name}: {point.percentage:.1f} %".toJson)))
   }
