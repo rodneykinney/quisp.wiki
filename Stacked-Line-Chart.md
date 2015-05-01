@@ -1,4 +1,4 @@
-<img src="https://github.com/rodneykinney/quisp/blob/master/examples/WorldPopulation.png" width="400" height="400">
+<img src="https://github.com/rodneykinney/quisp/blob/master/examples/WorldPop.png" width="400" height="400">
 
     import quisp.Plot._
     import quisp.enums._
