@@ -1,8 +1,46 @@
 <img src="https://github.com/rodneykinney/quisp/blob/master/examples/HeightVsWeight.png" height=400 width=400>
 
-
     import quisp.Plot._
-    import java.awt.Color
+
+    val fColor = new java.awt.Color(223, 83, 83, 128)
+    val mColor = new java.awt.Color(119, 152, 191, 128)
+    scatter(femaleData)
+        .title("Height vs Weight by Gender")
+        .xAxis.label("Height (cm)")
+        .yAxis.label("Weight (kg)")
+        .series(0).name("Female")
+        .series(0).color(fColor)
+        .series(0).markerOptions.fillColor(fColor)
+        .addSeries(maleData)
+        .series(1).name("Male")
+        .series(1).color(mColor)
+        .series(1).markerOptions.fillColor(mColor)
+
+---
+##Highcharts
+
+<img src="https://github.com/rodneykinney/quisp/blob/master/examples/HeightVsWeight-Hc.png" height=400 width=400>
+
+    import quisp.highcharts.Plot._
+    import quisp.enums._
+
+    scatter(femaleData)
+      .title.text("Height vs Weight by Gender")
+      .xAxis.title.text("Height (cm)")
+      .yAxis.title.text("Weight (kg)")
+      .legend.layout(Orientation.VERTICAL)
+      .legend.horizontalJustification(HAlign.LEFT)
+      .legend.position(100, 80)
+      .legend.floating(true)
+      .legend.verticalJustification(VAlign.TOP)
+      .series(0).name("Female")
+      .series(0).settings.color(new java.awt.Color(223, 83, 83, 128))
+      .addSeries(maleData)
+      .series(1).name("Male")
+      .series(1).settings.color(new java.awt.Color(119, 152, 191, 128))
+
+---
+##Data
     val femaleData =
       List((161.2, 51.6), (167.5, 59.0), (159.5, 49.2), (157.0, 63.0), (155.8, 53.6),
         (170.0, 59.0), (159.1, 47.6), (166.0, 69.8), (176.2, 66.8), (160.2, 75.2),
@@ -108,17 +146,3 @@
       (170.2, 62.3), (177.8, 82.7), (179.1, 79.1), (190.5, 98.2), (177.8, 84.1),
       (180.3, 83.2), (180.3, 83.2))
 
-    scatter(femaleData)
-      .title.text("Height vs Weight by Gender")
-      .xAxis.title.text("Height (cm)")
-      .yAxis.title.text("Weight (kg)")
-      .legend.layout(Orientation.VERTICAL)
-      .legend.horizontalJustification(HAlign.LEFT)
-      .legend.position(100, 80)
-      .legend.floating(true)
-      .legend.verticalJustification(VAlign.TOP)
-      .series(0).name("Female")
-      .series(0).settings.color(new Color(223, 83, 83, 128))
-      .addSeries(maleData)
-      .series(1).name("Male")
-      .series(1).settings.color(new Color(119, 152, 191, 128))
